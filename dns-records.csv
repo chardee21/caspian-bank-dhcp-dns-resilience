@@ -1,0 +1,5 @@
+Resolver,Name,Type,Address
+DC-DNS,app.training.test,A,10.60.60.20
+DC-DNS,recovery.training.test,A,10.70.60.20
+DR-DNS,app.training.test,A,10.60.60.20
+DR-DNS,recovery.training.test,A,10.70.60.20
